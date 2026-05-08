@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pillow
+pytesseract
+python-multipart
+streamlit
+requests
+loguru
+sqlalchemy
+psycopg2-binary
+pydantic
