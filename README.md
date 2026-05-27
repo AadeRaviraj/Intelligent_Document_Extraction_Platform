@@ -1,6 +1,6 @@
 # Intelligent Document Extraction Platform
 
-A Python-based intelligent document processing system that automatically extracts structured information from uploaded identity documents using OCR (Tesseract) and rule-based extraction (Regex + Keyword Detection).
+A Rag-based intelligent document processing system that automatically extracts structured information from uploaded identity documents using OCR (Tesseract) and rule-based extraction (Regex + Keyword Detection).
 
 ---
 
